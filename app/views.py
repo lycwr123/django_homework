@@ -1,4 +1,4 @@
 from django.http import HttpResponse
 
 def index(request):
-    return HttpResponse("Python开发部署实训作业")
+    return HttpResponse("Python 开发部署实训作业")
